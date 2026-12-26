@@ -1,0 +1,8 @@
+:::writing{variant="standard" id="58321"}
+```txt
+flet
+flet-map
+requests
+python-dotenv
+```
+:::
